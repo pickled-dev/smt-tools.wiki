@@ -34,4 +34,12 @@ This one is probably quite obvious to anyone who's played more than Persona 5. T
 There is strikingly little information about this on the web, the best I found was a [GameFAQs thread](https://gamefaqs.gamespot.com/boards/835628-persona-5/75476187) from a while back.
 > Skill inheritance types return in P5. Each persona has a hidden inheritance type that determines what skills it can receive during fusion based on the skills' elements. These restrictions apply to both the guillotine and gallows, but can be bypassed through use of skill cards. Furthermore, unique skills cannot be passed on irregardless of inheritance type. There are a total of twelve inheritance types with the following restrictions:
 
-There are two primaries paths I take when trying to  
+# Algorithm
+My algorithm is not build with standard methods as I want to view the data as it processes. So instead I use RXJs to emit the data as it is calculated. Because of this all of my top-level methods are void. Instead of returning data, they emit through the RXJs subjects so the listeners can pass it on to the DOM.
+
+There are two primaries paths I take when trying to build a demon, and they depend on if I am given a specific demon to fuse to or not.
+
+## Build Any demon with given skills
+
+
+## Build a specific demon with given skills
