@@ -1,2 +1,1 @@
-* Project Structure
-* Demon Builder
+Welcome to my documentation for `smt-tools`. Most of the explanation for the methods used will be in the code itself. Every function or method should have a description. If you don't see one, it is probably because it is a method defined in an abstract class, try to going to the parent object and see if there is documentation. If there is not, open an issue and I will add some.
