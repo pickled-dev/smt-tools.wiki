@@ -71,7 +71,7 @@ There are 4 main methods in the DemonBuilder: `validateInput`, `getFusionChains`
 ### Abstraction
 At the time of writing, I have only implemented the DemonBuilder for Persona 5, and I have only played Persona 5 and Persona 5 Royal. Persona 5 Royal introduces new mechanics that will require a P5RDemonBuilder that won't even be able to extend the P5DemonBuilder. And from what I know of Persona 3 it would also require a major rewrite to work for that game.
 
-So I want to keep as many methods as possible implemented in the abstract class of DemonBuilder to minimize the work to implement each new game, but I'm assuming all 6 methods will need to be re-implemented for almost every game. Perhaps in the case of P3P it will be able to extend the P3DemonBuilder, or--if I'm lucky--P3P will be able to simply use the P3DemonBuilder with a different dataset.
+So I want to keep as many methods as possible implemented in the abstract class of DemonBuilder to minimize the work to implement each new game, but I'm assuming all 8 methods will need to be re-implemented for almost every game. Perhaps in the case of P3P it will be able to extend the P3DemonBuilder, or--if I'm lucky--P3P will be able to simply use the P3DemonBuilder with a different dataset.
 
 ### validateInput()
 So far I have identified 7 fail conditions that can be determined easily by examining user input with little calculation:
